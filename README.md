@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## VyomGarud — Autonomous UAV Systems Landing Page
 
-## Getting Started
+A single-page marketing site for VyomGarud, a defense-grade UAV and drone intelligence company.  
+The experience focuses on conveying precision, reliability, and advanced autonomy with a dark, futuristic aesthetic.
 
-First, run the development server:
+![VyomGarud Hero Section](./docs/screenshot-hero.png "Replace with your captured screenshot or GIF")
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+> _Brief_: Build a modern, responsive landing page with hero, about, capabilities, highlights, and contact sections.
+
+---
+
+## 🚀 Tech Stack
+
+- **Next.js 14 (App Router)** — routing, metadata, image optimization
+- **React 18 + TypeScript** — component-driven architecture
+- **Tailwind CSS** — rapid styling with custom tokens
+- **Framer Motion** — subtle motion reveals and hover interactions
+- **Lucide Icons** — consistent iconography
+
+---
+
+## 🧭 Key Sections
+
+- **Hero** — bold headline, value proposition, CTAs, telemetry inspired card
+- **About** — mission statement, stats, and capability narrative
+- **Capabilities** — four feature cards highlighting product pillars
+- **Highlights** — proof-points supporting trust & readiness
+- **Contact** — secure mission briefing form and footer details
+
+---
+
+## 🎨 Design Notes
+
+- **Palette**: charcoal `#05070C`, white `#F3F3F5`, accent orange `#FF7B00`
+- **Typography**: Poppins for headings, Inter for body
+- **Motifs**: Radial energy glows, glassmorphism panels, high contrast text
+- **Animations**: Staggered fade/slide reveals (`framer-motion`), hover emphasis on interactive cards
+- **Responsiveness**: CSS grid + flex layouts tuned for mobile → desktop breakpoints
+
+---
+
+## 📁 Project Structure Highlights
+
+```
+app/
+  layout.tsx     # font imports, metadata, global shell
+  page.tsx       # landing page sections & content
+  globals.css    # theme tokens, background gradients, heading utility
+public/          # placeholder Next.js assets (replace as needed)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# install dependencies
+npm install
 
-## Learn More
+# start development server
+npm run dev
 
-To learn more about Next.js, take a look at the following resources:
+# lint for quality checks
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The app will be available at [http://localhost:3000](http://localhost:3000).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ✅ Submission Checklist
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [ ] Capture and add updated screenshots/GIFs to `docs/`
+- [ ] Push to GitHub with clear commit history
+- [ ] (Optional) Deploy via Vercel or Netlify and add the link here
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📄 License
+
+This assessment project is created for the VyomGarud Web Developer Intern assignment.  
+Feel free to reuse the structure or styling ideas for your personal portfolio submissions.
